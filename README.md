@@ -1,4 +1,4 @@
-<h2 align="left">Hi 👋! My name is Ritobrata Dutta and I'm a Developer, from Kolkata</h2></br>
+<h2 align="left">Hi 👋! My name is Ritobrata Dutta and I'm a Developer, from Kolkata</h2>
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=drito04&theme=github_dark_dimmed&hide_border=false&include_all_commits=true&count_private=true)<br/><br/>
